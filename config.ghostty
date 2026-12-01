@@ -3,11 +3,11 @@ font-family = IosevkaAlexJiang
 font-family = Noto Serif CJK SC
 font-size = 18
 theme = Everest
-background-image = ~/.config/ghostty/everest_sunset.png
+background-image = ~/.config/ghostty/anya.png
 background-image-fit = cover
 background-opacity = 0.8541
 background-opacity-cells = true
-minimum-contrast = 1.1459
+minimum-contrast = 1.618
 
 # --- Behavior ---
 term = xterm-256color
